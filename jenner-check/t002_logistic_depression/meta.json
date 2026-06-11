@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_logistic_depression",
+  "source_file": "Social Capital MS.sas",
+  "source_blob_sha": "fecb79c375e21557065f07f1cebd49d987690802",
+  "source_commit": "2a1d54ec6aa3dff8c1662b386ec17e53d3ee0a7b",
+  "tier": "real_data",
+  "notes": "Three PROC LOGISTIC regressions (depression, employment, TANF outcomes) with eff_dose|aces interaction term from Social Capital analysis. External bwhnp2 pipeline replaced with inline 20-row mock path dataset. ODDSRATIO /at() statements omitted (Jenner parse gap #403048); plain oddsratio preserved. All three models run to completion."
+}

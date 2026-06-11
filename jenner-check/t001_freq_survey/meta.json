@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_freq_survey",
+  "source_file": "Social Capital MS.sas",
+  "source_blob_sha": "fecb79c375e21557065f07f1cebd49d987690802",
+  "source_commit": "2a1d54ec6aa3dff8c1662b386ec17e53d3ee0a7b",
+  "tier": "real_data",
+  "notes": "PROC FREQ counting survey timepoints from 5-wave BWHN Phase II study. External bwhnp2 libname replaced with inline DATALINES mock data (12 baseline, 7 M3, 5 M12 rows). Preserves variable names, cohort logic, WIC/SNAP/TANF derivations, and PROC FREQ survey table."
+}

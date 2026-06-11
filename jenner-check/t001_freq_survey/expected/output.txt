@@ -1,0 +1,17 @@
+                                                        headers                                                         
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+survey    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                12     50.00           12        50.00
+2                 7     29.17           19        79.17
+5                 5     20.83           24       100.00
+
+Chi-Square Test
+for Equal Proportions
+
+Chi-Square                           3.2500
+DF                                        2
+Pr > ChiSq                           0.1969
